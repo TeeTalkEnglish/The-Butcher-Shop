@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Stage</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="course-header">
+    <p class="eyebrow" id="stage-eyebrow"></p>
+    <h1 id="stage-title"></h1>
+    <p class="intro" id="stage-intro"></p>
+    <div class="header-actions">
+      <a class="back-link" href="../index.html">â† Back to course</a>
+      <a class="back-link" href="../../../../../index.html">â† Back to The Butcher Shop</a>
+    </div>
+  </header>
+  <main>
+    <section class="welcome-card">
+      <p class="section-label">STAGE PROGRESS</p>
+      <div class="progress-label"><strong>Completed lessons</strong><span id="stage-progress-text">0 of 10 lessons complete</span></div>
+      <progress id="stage-progress" max="10" value="0"></progress>
+    </section>
+    <section><p class="section-label">LESSONS</p><div class="lesson-grid" id="lesson-grid"></div></section>
+  </main>
+  <script src="../course.js"></script>
+  <script src="../curriculum.js"></script>
+  <script src="../stage.js"></script>
+</body>
+</html>
+
